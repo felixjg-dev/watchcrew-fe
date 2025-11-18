@@ -45,9 +45,9 @@ class ApiClient {
   }
 
   private getHeaders(customHeaders?: HeadersInit): HeadersInit {
-    const headers: HeadersInit = {
+    const headers: Record<string, string> = {
       'Content-Type': 'application/json',
-      ...customHeaders,
+      ...(customHeaders as Record<string, string>),
     };
 
     const token = getAuthToken();
