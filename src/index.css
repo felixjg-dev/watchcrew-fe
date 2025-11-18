@@ -1,0 +1,154 @@
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  /* Light mode colors (default) */
+  --color-background: #ffffff;
+  --color-text: #000000;
+  --color-text-secondary: #333333;
+  --color-text-muted: #666666;
+  
+  /* Interactive elements - Black/White for light mode */
+  --color-button-bg: #000000;
+  --color-button-text: #ffffff;
+  --color-button-hover-bg: #333333;
+  --color-button-hover-text: #ffffff;
+  
+  /* Secondary buttons */
+  --color-button-secondary-bg: #333333;
+  --color-button-secondary-text: #ffffff;
+  --color-button-secondary-hover-bg: #4d4d4d;
+  
+  /* Surfaces and cards */
+  --color-surface: #f8f9fa;
+  --color-surface-hover: #e9ecef;
+  --color-border: #dee2e6;
+  --color-border-light: #e9ecef;
+  
+  /* Accent colors */
+  --color-accent: #000000;
+  --color-accent-hover: #333333;
+  
+  /* Input fields */
+  --color-input-bg: #ffffff;
+  --color-input-border: #dee2e6;
+  --color-input-border-focus: #000000;
+  --color-input-text: #000000;
+  
+  /* Danger/Error */
+  --color-danger: #dc3545;
+  --color-danger-hover: #c82333;
+  --color-danger-bg: #fff5f5;
+  --color-danger-border: #fee;
+  
+  /* Success */
+  --color-success: #28a745;
+  --color-success-hover: #218838;
+  
+  /* Navbar */
+  --color-navbar-bg: rgba(255, 255, 255, 0.8);
+  --color-navbar-text: #000000;
+  
+  /* Popover/Menu */
+  --color-popover-bg: #ffffff;
+  --color-popover-hover: #f5f5f5;
+  --color-popover-shadow: rgba(0, 0, 0, 0.15);
+  
+  /* Avatar icon */
+  --color-avatar-bg: #000000;
+  --color-avatar-icon: #ffffff;
+
+  /* Apply colors */
+  color: var(--color-text);
+  background-color: var(--color-background);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    /* Dark mode colors */
+    --color-background: #1a1a1a;
+    --color-text: #ffffff;
+    --color-text-secondary: #e0e0e0;
+    --color-text-muted: #a0a0a0;
+    
+    /* Interactive elements - White/Black for dark mode */
+    --color-button-bg: #ffffff;
+    --color-button-text: #000000;
+    --color-button-hover-bg: #e0e0e0;
+    --color-button-hover-text: #000000;
+    
+    /* Secondary buttons */
+    --color-button-secondary-bg: #cccccc;
+    --color-button-secondary-text: #000000;
+    --color-button-secondary-hover-bg: #b3b3b3;
+    
+    /* Surfaces and cards */
+    --color-surface: #2a2a2a;
+    --color-surface-hover: #333333;
+    --color-border: #404040;
+    --color-border-light: #333333;
+    
+    /* Accent colors */
+    --color-accent: #ffffff;
+    --color-accent-hover: #e0e0e0;
+    
+    /* Input fields */
+    --color-input-bg: #2a2a2a;
+    --color-input-border: #404040;
+    --color-input-border-focus: #ffffff;
+    --color-input-text: #ffffff;
+    
+    /* Danger/Error */
+    --color-danger: #ff4757;
+    --color-danger-hover: #ff6b7a;
+    --color-danger-bg: #2d1f20;
+    --color-danger-border: #4a2c2e;
+    
+    /* Success */
+    --color-success: #2ecc71;
+    --color-success-hover: #27ae60;
+    
+    /* Navbar */
+    --color-navbar-bg: rgba(26, 26, 26, 0.8);
+    --color-navbar-text: #ffffff;
+    
+    /* Popover/Menu */
+    --color-popover-bg: #2a2a2a;
+    --color-popover-hover: #333333;
+    --color-popover-shadow: rgba(0, 0, 0, 0.5);
+    
+    /* Avatar icon */
+    --color-avatar-bg: #ffffff;
+    --color-avatar-icon: #000000;
+  }
+}
+
+.action-div {
+  cursor: pointer;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  transition: 300ms all;
+  background-color: var(--color-surface-hover);
+
+  &:hover {
+    background-color: var(--color-surface);
+  }
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}

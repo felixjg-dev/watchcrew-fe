@@ -1,0 +1,102 @@
+.WC-navbar {
+  height: 60px;
+  backdrop-filter: blur(10px);
+  background-color: var(--color-navbar-bg);
+  display: flex;
+  align-items: center;
+  padding-inline: 1rem;
+  justify-content: space-between;
+
+  .nav-menu {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 0;
+    margin: 0;
+
+    li {
+      list-style: none;
+    }
+  }
+
+  .nav-item {
+    position: relative;
+    cursor: pointer;
+    padding-bottom: 0.25rem;
+    background: none;
+    border: none;
+    font-family: inherit;
+    color: var(--color-navbar-text);
+    font-size: 1.1rem;
+    text-decoration: none;
+    
+    &::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      height: 2px;
+      background: currentColor;
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform 0.3s ease;
+      will-change: transform;
+    }
+
+    &:hover::after,
+    &--active::after {
+      transform: scaleX(1);
+      transform-origin: left;
+    }
+
+    &:not(:hover):not(.nav-item--active)::after {
+      transform-origin: right;
+    }
+  }
+
+  .user-icon {
+    cursor: pointer;
+    border-radius: 50%;
+    background: var(--color-avatar-bg);
+    color: var(--color-avatar-icon);
+    padding: .55rem;
+
+    svg {
+      display: block;
+      
+      path {
+        fill: var(--color-avatar-icon) !important;
+      }
+    }
+  }
+}
+
+.avatar-popover-menu {
+  background: var(--color-popover-bg);
+  border-radius: 8px;
+  padding: 0.5rem;
+  box-shadow: 0 4px 12px var(--color-popover-shadow);
+  min-width: 150px;
+  z-index: 1000;
+  color: var(--color-text);
+
+  .menu-item {
+    display: block;
+    width: 100%;
+    outline: none;
+    font-size: 1rem;
+    border: none;
+    text-align: left;
+    background: inherit;
+    padding: 0.75rem 1rem;
+    cursor: pointer;
+    border-radius: 4px;
+    transition: background-color 0.2s;
+
+    &:hover {
+      background: var(--color-popover-hover);
+    }
+  }
+}

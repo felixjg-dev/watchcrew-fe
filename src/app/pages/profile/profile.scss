@@ -1,0 +1,139 @@
+.profile-page {
+  padding: 2rem;
+  max-width: 800px;
+  margin: 0 auto;
+  color: var(--color-text);
+}
+
+.profile-form {
+  margin-top: 2rem;
+
+  .form-section {
+    margin-bottom: 3rem;
+    padding: 1.5rem;
+    background-color: var(--color-surface);
+    border-radius: 8px;
+
+    h2 {
+      margin-top: 0;
+      margin-bottom: 1.5rem;
+      font-size: 1.25rem;
+      color: var(--color-text-secondary);
+    }
+  }
+
+  .form-group {
+    margin-bottom: 1.5rem;
+
+    label {
+      display: block;
+      margin-bottom: 0.5rem;
+      font-weight: 500;
+      color: var(--color-text-muted);
+    }
+
+    input[type="text"] {
+      width: 100%;
+      padding: 0.75rem;
+      border: 1px solid var(--color-input-border);
+      border-radius: 4px;
+      font-size: 1rem;
+      transition: border-color 0.3s;
+      background-color: var(--color-input-bg);
+      color: var(--color-input-text);
+
+      &:focus {
+        outline: none;
+        border-color: var(--color-input-border-focus);
+      }
+    }
+
+    input[type="file"] {
+      display: block;
+      margin-top: 0.5rem;
+      color: var(--color-text);
+    }
+  }
+
+  .photo-upload {
+    .photo-preview {
+      margin-top: 1rem;
+
+      img {
+        max-width: 200px;
+        max-height: 200px;
+        border-radius: 50%;
+        object-fit: cover;
+        border: 3px solid var(--color-border);
+      }
+    }
+  }
+
+  .categories-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+
+    .category-chip {
+      width: fit-content;
+      padding: 0.75rem 1rem;
+      border: 2px solid var(--color-border);
+      border-radius: .25rem;
+      background-color: var(--color-input-bg);
+      color: var(--color-text);
+      cursor: pointer;
+      font-size: 0.9rem;
+      transition: all 0.3s;
+
+      &:hover {
+        border-color: var(--color-accent);
+        background-color: var(--color-surface-hover);
+      }
+
+      &.selected {
+        background-color: var(--color-button-bg);
+        color: var(--color-button-text);
+        border-color: var(--color-button-bg);
+
+        &:hover {
+          background-color: var(--color-button-hover-bg);
+          border-color: var(--color-button-hover-bg);
+        }
+      }
+    }
+  }
+
+  .form-actions {
+    display: flex;
+    gap: 1rem;
+    justify-content: flex-end;
+    margin-top: 2rem;
+
+    button {
+      padding: 0.75rem 2rem;
+      border: none;
+      border-radius: 4px;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: all 0.3s;
+
+      &.btn-primary {
+        background-color: var(--color-button-bg);
+        color: var(--color-button-text);
+
+        &:hover {
+          background-color: var(--color-button-hover-bg);
+        }
+      }
+
+      &.btn-secondary {
+        background-color: var(--color-button-secondary-bg);
+        color: var(--color-button-secondary-text);
+
+        &:hover {
+          background-color: var(--color-button-secondary-hover-bg);
+        }
+      }
+    }
+  }
+}
